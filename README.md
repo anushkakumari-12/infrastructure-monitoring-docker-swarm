@@ -41,10 +41,15 @@ A Python-based autoscaling script checks CPU usage and adjusts the number of app
 
 ## Project Screenshots
 
+## Project Screenshots
+
+### Grafana Monitoring Dashboard
 ![Grafana Dashboard](./grafana-dashboard.png.png)
 
+### Docker Swarm Services
 ![Docker Services](./docker-services.png.png)
 
+### Prometheus Monitoring Targets
 ![Prometheus Targets](./prometheus-targets.png.png)
 
 The Grafana dashboard visualizes:
